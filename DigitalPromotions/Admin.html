@@ -1,0 +1,1842 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Digital Promotions Admin | RMH Solutions LLC</title>
+<style>
+:root{--navy:#090633;--deep:#0b2342;--teal:#249eae;--cyan:#20cef5;--line:#b5d4dc55;--muted:#c5e0e8;--panel:#0d2b43;--white:#fff}
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:linear-gradient(105deg,#090633 4%,#0b2342 39%,#249eae 100%);color:#fff;font:15px 'Segoe UI',Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #52d9ff;outline-offset:3px}button{background:transparent;border:1px solid var(--line);border-radius:5px;padding:9px 13px}button:hover{background:#ffffff16}button[disabled]{cursor:not-allowed;opacity:.45}button.primary{background:var(--cyan);color:#09213c;border-color:var(--cyan);font-weight:600}button.primary:hover{background:#6ce4ff}.header{display:flex;justify-content:space-between;align-items:center;padding:20px 30px;border-bottom:1px solid var(--line);gap:16px}.brand{font-size:12px;letter-spacing:2px;font-weight:600;color:var(--muted);margin:0 0 4px}h1{font-size:25px;font-weight:600;margin:0;letter-spacing:-.6px}.version{font-size:12px;color:var(--muted);text-align:right}.version strong{display:block;color:#fff;font-size:14px;margin-bottom:4px}.menubar{display:flex;align-items:center;gap:4px;padding:0 24px;background:#09063340;border-bottom:1px solid var(--line)}.menu{position:relative}.menu>button{border:0;border-radius:0;padding:13px 16px;display:flex;align-items:center;gap:9px;font-weight:600}.menu>button[aria-expanded=true]{color:var(--cyan);background:#ffffff12}.menu-items{position:absolute;min-width:195px;top:100%;left:0;background:#12354d;border:1px solid #638a9a;border-radius:0 0 5px 5px;z-index:10;box-shadow:0 12px 24px #0004;padding:5px}.menu-items button{display:block;border:0;width:100%;text-align:left;padding:10px}.menu-items button:disabled{opacity:.45}.menu-items button:not(:disabled):hover{background:#20cef52c}.menu-items[hidden],section[hidden],div[hidden]{display:none!important}.workspace{padding:24px 30px 36px;max-width:1500px;margin:auto}.heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}.heading h2{font-size:22px;font-weight:600;margin:0}.subtle{font-size:13px;color:var(--muted)}.toolbar{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}.search{display:flex;align-items:center;border:1px solid #b5d4dc80;border-radius:6px;background:#07152b45;padding:0 11px;gap:9px;max-width:380px;flex:1;min-width:190px}.search input{color:#fff;background:none;border:0;padding:11px 0;width:100%;min-width:0}.search input::placeholder{color:var(--muted)}.search svg{flex:none}select{background:#12354d;color:white;border:1px solid #b5d4dc80;padding:10px;border-radius:5px}.count{margin-left:auto;color:var(--muted);font-size:13px}.tablewrap{border:1px solid var(--line);border-radius:7px;overflow:auto;background:#0a21383d}.tablewrap.business{max-height:280px;min-height:105px}.tablewrap.campaign{max-height:280px}table{width:100%;border-collapse:collapse;text-align:left;min-width:660px}th,td{padding:11px 14px;border-bottom:1px solid #ffffff20;vertical-align:middle}th{font-size:13px;font-weight:600;color:#e0eff4;position:sticky;top:0;background:#12354d;z-index:1;white-space:nowrap}th button{border:none;padding:0;font-size:inherit;font-weight:inherit}td{font-size:14px}tr:last-child td{border-bottom:0}tbody tr[data-id]{cursor:pointer}tbody tr[data-id]:hover{background:#ffffff12}tbody tr.selected{background:#20cef522;box-shadow:inset 3px 0 var(--cyan)}.rowname{font-weight:600}.status{display:inline-flex;align-items:center;gap:7px;font-size:13px;white-space:nowrap}.status:before{content:'';width:8px;height:8px;border-radius:50%;background:#9bafbd}.status.active:before{background:#64ebbd}.status.expired:before{background:#ffc477}.status.scheduled:before{background:#79d9ff}.rowaction{border:0;color:#b8f1ff;padding:4px 8px}.empty{text-align:center;color:var(--muted);padding:25px}.detail{margin-top:24px;border-top:1px solid var(--line);padding-top:18px}.detail h3{font-size:19px;margin:0;font-weight:600}.detailgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 24px;margin:13px 0 24px}.field{min-width:0}.field label{display:block;font-size:12px;color:var(--muted);margin-bottom:5px}.value{min-height:37px;border:1px solid #b5d4dc55;border-radius:5px;padding:8px 11px;background:#09183126;overflow-wrap:anywhere;display:flex;align-items:center;gap:8px}.value a{color:#b6f3ff}.swatch{width:21px;height:21px;border:1px solid #ffffff75;border-radius:3px;flex:none}.wide{grid-column:1/-1}.detail .heading{margin-bottom:10px}.footer{padding:13px 30px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;display:flex;justify-content:center;text-align:center;gap:10px}.notice{background:#07152b50;border:1px solid var(--line);border-left:3px solid var(--cyan);padding:10px 13px;margin-bottom:20px;border-radius:5px;color:var(--muted);font-size:13px}.notice strong{color:#fff}.campaign-detail{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}.breadcrumbs{display:flex;gap:9px;align-items:center;color:var(--muted);font-size:13px;margin-bottom:14px}.breadcrumbs button{border:0;color:#a8edfc;padding:0;text-decoration:underline}.right{text-align:right}#globalCampaign .detailgrid{margin-top:18px}@media(max-width:750px){.header,.workspace,.footer{padding-left:14px;padding-right:14px}.header{align-items:flex-start}h1{font-size:20px}.menubar{padding-left:8px}.detailgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.heading{flex-wrap:wrap}.count{margin-left:0}.footer{flex-wrap:wrap}}@media(max-width:440px){.header{flex-direction:column;gap:8px}.version{text-align:left}.detailgrid{grid-template-columns:1fr}.toolbar .search{max-width:none}.toolbar select{width:100%}}
+/* Dedicated screens: keep the workspace focused and use a single top-level heading. */
+body{display:flex;flex-direction:column}.workspace{width:100%;flex:1}.notice{margin-bottom:18px;padding:8px 12px}.tablewrap.business,.tablewrap.campaign{max-height:none}.tablewrap.business{min-height:0}#businessDetail .detailgrid,#campaignDetail .detailgrid{margin-top:18px}#businessDetail .heading h2,#campaignDetail .heading h2{font-size:25px}#businessDetail .heading:nth-of-type(4){margin-top:22px}#campaignDetail .breadcrumbs,#businessDetail .breadcrumbs{margin-bottom:18px}#campaignDetail .subtle{margin-top:-5px}#campaignDetail .detailgrid{max-width:1100px}
+.business-form{max-width:1100px}.business-form .detailgrid{gap:18px 24px;margin:18px 0 22px}.business-form input:not([type=color]),.business-form select{width:100%;min-width:0;background:#09183140;border:1px solid #b5d4dc80;border-radius:5px;color:white;padding:10px 11px;height:42px}.business-form input::placeholder{color:#c5e0e8}.business-form select option{background:#12354d;color:white}.color-control{display:flex;gap:8px;align-items:center}.color-control input[type=color]{flex:none;width:49px;height:42px;padding:3px;background:#0b2342;border:1px solid #b5d4dc80;border-radius:5px;cursor:pointer}.hint{font-size:12px;color:var(--muted);margin-top:5px}.form-actions{display:flex;gap:10px}.form-message{color:#ffd1d1;font-size:14px;margin-top:12px}.saved-message{color:#9df5d4;font-size:13px;margin:0 0 16px}.saved-message:empty{display:none}
+.website-control{display:flex;align-items:center;border:1px solid #b5d4dc80;border-radius:5px;background:#09183140;overflow:hidden;height:42px}.website-control span{padding-left:11px;white-space:nowrap;flex:none;color:white}.business-form .website-control input:not([type=color]){border:0;outline:0;background:transparent;padding-left:0;height:40px;min-width:0}.website-control:focus-within{outline:2px solid #52d9ff;outline-offset:3px}
+/* Fixed application shell: only record grids scroll on listing screens. */
+@media (min-height: 420px) {
+html,body{height:100%;height:100dvh;min-height:0;overflow:hidden}
+body{display:flex;flex-direction:column}
+.header,.menubar,.footer{flex:0 0 auto}
+.header{padding-top:14px;padding-bottom:14px}
+.workspace{flex:1 1 0;min-height:0;margin:0 auto;padding-top:16px;padding-bottom:16px;display:flex;flex-direction:column;overflow:hidden}
+.notice{flex:0 0 auto;margin-bottom:14px}
+.workspace>section:not([hidden]){flex:1 1 0;min-height:0;min-width:0}
+#businesses:not([hidden]),#campaigns:not([hidden]),#businessDetail:not([hidden]){display:flex;flex-direction:column}
+#businesses>.heading,#businesses>.toolbar,#campaigns>.heading,#campaigns>.toolbar,#businessDetail>.heading,#businessDetail>.breadcrumbs,#businessDetail>.detailgrid,#businessDetail>.saved-message{flex:0 0 auto}
+#businesses>.tablewrap,#campaigns>.tablewrap,#businessDetail>.tablewrap{flex:0 1 auto;min-height:0;max-height:none;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+#businessDetail{overflow:auto}
+#businessFormScreen,#campaignDetail{overflow:auto;overscroll-behavior:contain}
+}
+/* At constrained heights the business details must remain reachable. */
+@media (max-height: 600px){#businessDetail>.detailgrid{gap:8px 16px;margin:8px 0 14px}#businessDetail>.tablewrap{min-height:90px}}
+@media (max-width: 750px){.workspace{padding-top:10px;padding-bottom:10px}.header{padding-top:10px;padding-bottom:10px}.notice{margin-bottom:10px}.footer{padding-top:8px;padding-bottom:8px}#businessDetail>.tablewrap{min-height:100px}}
+.business-form.campaign-form textarea{display:block;width:100%;min-width:0;background:#09183140;border:1px solid #b5d4dc80;border-radius:5px;color:white;padding:10px 11px;font:inherit;resize:vertical;min-height:90px}.campaign-form input[type=date]{color-scheme:dark}.campaign-form select:disabled{opacity:.75;cursor:default}.campaign-form .detailgrid{gap:14px 24px}.campaign-form .field.wide{grid-column:1/-1}
+@media(min-height:420px){#campaignFormScreen{overflow:auto;overscroll-behavior:contain}}
+@media(min-height:420px){#businessCampaigns:not([hidden]){display:flex;flex-direction:column;flex:1 1 0;min-height:0}#businessCampaigns>.heading,#businessCampaigns>.breadcrumbs,#businessCampaigns>.toolbar{flex:0 0 auto}#businessCampaigns>.tablewrap{flex:0 1 auto;min-height:0;max-height:none;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}}
+#businessCampaigns .breadcrumbs{margin-bottom:14px}
+/* Existing imagery only. Thumbnails use the uploaded file without alteration. */
+.image-entry,.image-detail{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1100px;padding:12px 14px;border:1px solid #b5d4dc55;border-radius:6px;background:#09183126;margin:0 0 16px;min-width:0}
+.image-entry-controls,.image-detail>div{flex:1;min-width:0}
+.image-entry label,.image-detail label{display:block;color:var(--muted);font-size:12px;margin-bottom:7px;font-weight:600}
+.business-form .image-entry input[type=file]{height:auto;max-width:100%;padding:5px;border:0;background:transparent;font-size:13px}
+.image-entry input::file-selector-button{font:inherit;background:var(--cyan);color:#09213c;border:0;border-radius:5px;padding:8px 11px;margin-right:10px;font-weight:600;cursor:pointer}
+.image-filename{font-size:13px;overflow-wrap:anywhere;color:#fff;margin-top:4px}.image-entry .hint,.image-detail .hint{margin:4px 0 0}.promotion-thumb{width:112px;height:112px;object-fit:contain;background:#07152b65;border-radius:5px;border:1px solid #b5d4dc55;flex:none}.promotion-thumb[hidden]{display:none!important}
+.image-detail{justify-content:flex-start;align-items:flex-start}.image-detail .promotion-thumb{width:145px;height:145px}
+@media(max-width:480px){.image-entry,.image-detail{align-items:flex-start;flex-direction:column}.promotion-thumb{width:100%;height:130px}}
+/* Sandboxed customer-facing preview, with desktop and phone viewport sizes. */
+.preview-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.preview-actions button[aria-pressed=true]{background:#20cef5;color:#09213c;border-color:#20cef5;font-weight:600}
+.preview-info{font-size:13px;color:var(--muted);margin-bottom:10px}
+.preview-info span:not(:empty){display:block;margin-top:4px;color:#ffdea3}
+.preview-stage{background:#07152b50;border:1px solid #b5d4dc55;border-radius:6px;overflow:hidden;min-height:320px;display:flex;justify-content:center}
+.preview-stage iframe{display:block;border:0;width:100%;height:100%;min-height:320px;background:#f7f1e8;max-width:100%}
+.preview-stage iframe.mobile{width:390px}
+@media(min-height:420px){#promotionPreview:not([hidden]){display:flex;flex-direction:column;flex:1 1 0;min-height:0}#promotionPreview>.heading,#promotionPreview>.breadcrumbs,#promotionPreview>.preview-info{flex:0 0 auto}#promotionPreview>.preview-stage{flex:1 1 0;min-height:0}#previewFrame{min-height:0}}
+@media(max-height:419px){.preview-stage iframe{height:75vh}}
+/* Focus mode: keep all available height for the customer-facing preview. */
+body:has(#promotionPreview:not([hidden])){height:100vh;height:100dvh;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+body:has(#promotionPreview:not([hidden]))>.header,body:has(#promotionPreview:not([hidden]))>.menubar,body:has(#promotionPreview:not([hidden]))>.footer,body:has(#promotionPreview:not([hidden])) .workspace>.notice{display:none}
+body:has(#promotionPreview:not([hidden]))>.workspace{padding:0;max-width:none;margin:0;width:100%;min-height:0;flex:1 1 0;display:flex;flex-direction:column;overflow:hidden}
+#promotionPreview:not([hidden]){display:flex;flex-direction:column;flex:1 1 0;min-height:0;min-width:0}
+.preview-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 16px;border-bottom:1px solid #b5d4dc55;background:#0b2342;flex:0 0 auto}
+.preview-toolbar-title{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.preview-toolbar-title h2{font-size:17px;font-weight:600;white-space:nowrap;margin:0}
+.preview-toolbar-title span{font-size:12px;color:var(--muted)}
+.preview-toolbar .preview-actions{flex:0 0 auto;gap:6px}
+.preview-toolbar button{padding:7px 12px;white-space:nowrap;font-size:13px}
+.preview-warning{flex:0 0 auto;background:#07152b;padding:7px 16px;color:#ffdea3;font-size:12px}
+.preview-warning:empty{display:none}
+#promotionPreview>.preview-stage{flex:1 1 0;min-height:0;border:0;border-radius:0;align-items:stretch;overflow:hidden}
+#promotionPreview .preview-stage iframe{height:auto;align-self:stretch;min-height:0;flex:0 1 auto}
+#promotionPreview .preview-stage iframe.mobile{width:390px;max-width:100%}
+@media(max-width:700px){.preview-toolbar{gap:8px;padding:8px;flex-wrap:wrap}.preview-toolbar-title{order:3;flex:1 0 100%;justify-content:flex-start;gap:8px}.preview-toolbar-title h2{font-size:15px}.preview-toolbar button{padding:7px 9px}.preview-toolbar-title span{font-size:11px}}
+/* Read-only generated links; compact rows to avoid a wide action column. */
+.campaign-links{max-width:1100px;margin:0 0 18px;padding:12px 14px;border:1px solid #b5d4dc55;border-radius:6px;background:#09183126}
+.campaign-links>.heading{margin-bottom:10px}.campaign-links h3{font-size:16px;font-weight:600;margin:0}.campaign-links label{display:block;font-size:12px;color:var(--muted);margin:0 0 4px}
+.link-rows{display:flex;flex-direction:column;gap:8px}.url-row{display:flex;align-items:center;gap:10px}.url-value{flex:1;min-width:0}.url-value a{display:block;color:#b6f3ff;font-size:13px;overflow-wrap:anywhere;line-height:1.4}.url-value a:not([href]){color:var(--muted);text-decoration:none}.url-row button{flex:0 0 auto;padding:6px 11px;font-size:13px}
+.campaign-links .hint{margin:9px 0 0}.campaign-links .saved-message{margin:8px 0 0}
+/* Standard high-contrast, square QR codes with a four-module quiet zone. */
+.link-qr-layout{display:grid;grid-template-columns:minmax(0,1fr) 155px;gap:18px;align-items:start}
+.campaign-qr{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:0}
+.campaign-qr canvas{width:136px;height:136px;background:white;border-radius:2px;image-rendering:pixelated}
+.campaign-qr canvas[hidden]{display:none}
+.campaign-qr button{padding:6px 9px;font-size:12px;white-space:nowrap}
+.campaign-qr .hint{margin:0;text-align:center;font-size:11px}
+@media(max-width:560px){.link-qr-layout{grid-template-columns:1fr}.campaign-qr{align-items:flex-start}}
+
+/* Minimal demo access gate; the access code exists only in browser memory. */
+#demoAccess{width:min(100%,440px);flex:0 0 auto!important;max-width:440px;margin:30px auto;padding:24px;background:#0b1d36cc;border:1px solid #a6d4e05c;border-radius:8px}
+#demoAccess h2{margin:0 0 14px}#demoAccess form{display:grid;gap:12px}#demoAccess input{width:100%;height:42px;background:#09183140;border:1px solid #b5d4dc80;border-radius:5px;color:white;padding:10px 11px}#adminNav[hidden],#demoAccess[hidden]{display:none!important}
+#lockPortal{padding:6px 12px;margin-left:auto;margin-right:10px;align-self:center}
+</style></head><body>
+<header class="header"><div><h1>Digital Promotions Platform</h1></div><div class="version"><strong>Admin Portal · v0.6</strong></div></header>
+<nav id="adminNav" class="menubar" aria-label="Administration" hidden>
+<div class="menu"><button type="button" aria-expanded="false" aria-controls="businessMenu">Businesses <span aria-hidden="true">▾</span></button><div id="businessMenu" class="menu-items" hidden><button data-nav="businesses">View Businesses</button><button id="menuAddBusiness">Add Business</button></div></div>
+<div class="menu"><button type="button" aria-expanded="false" aria-controls="campaignMenu">Campaigns <span aria-hidden="true">▾</span></button><div id="campaignMenu" class="menu-items" hidden><button data-nav="campaigns">View Campaigns</button><button id="menuAddCampaign">Add Campaign</button></div></div>
+<button type="button" id="lockPortal">Lock Portal</button></nav>
+<main class="workspace">
+<section id="demoAccess"><h2>Admin Portal</h2><form id="demoAccessForm"><label for="demoCode">Demo access code</label><input type="password" id="demoCode" autocomplete="off" required maxlength="256" placeholder="Enter your demo access code"><button type="submit" class="primary" id="unlockPortal">Open Portal</button><p class="hint" id="demoAccessStatus" role="status"></p></form></section>
+<section id="businesses" hidden><div class="heading"><h2>Businesses</h2><button class="primary" id="addBusiness">+ Add Business</button></div>
+<div class="toolbar"><div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="businessSearch" type="search" placeholder="Search by business name or slug" aria-label="Search businesses"></div><select id="businessFilter" aria-label="Filter business status"><option value="all">All statuses</option><option value="active">Active</option><option value="inactive">Inactive</option></select><span class="count" id="businessCount" aria-live="polite"></span></div>
+<div class="tablewrap business" tabindex="0" role="region" aria-label="Business grid"><table><thead><tr><th><button id="sortBusiness" aria-label="Sort business name">Business Name ↑</button></th><th>Slug</th><th>Status</th><th class="right">Campaigns</th><th><span class="subtle">Details</span></th></tr></thead><tbody id="businessRows"></tbody></table></div></section>
+<section id="businessDetail" hidden><p id="savedMessage" class="saved-message" role="status"></p><div class="breadcrumbs"><button type="button" id="backBusinesses">‹ Back to Businesses</button></div><div class="heading"><h2 id="businessTitle"></h2><button id="editBusiness">Edit Business</button></div><div id="businessFields" class="detailgrid"></div>
+<div class="form-actions"><button class="primary" type="button" id="viewBusinessCampaigns">View Campaigns <span id="associatedCount"></span> ›</button></div>
+</section>
+<section id="businessCampaigns" hidden>
+<div class="breadcrumbs"><button type="button" id="backBusinessDetail">‹ Back to Business</button></div>
+<div class="heading"><h2 id="businessCampaignTitle">Associated Campaigns</h2><button class="primary" id="addNestedCampaign">+ Add Campaign</button></div>
+<div class="toolbar"><div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input type="search" id="nestedSearch" placeholder="Search campaigns" aria-label="Search associated campaigns"></div><span id="nestedCount" class="count" aria-live="polite"></span></div><div class="tablewrap campaign" tabindex="0" role="region" aria-label="Associated campaigns grid"><table><thead><tr><th>Campaign Name</th><th>Start Date</th><th>End Date</th><th>Status</th><th>Details</th></tr></thead><tbody id="nestedCampaignRows"></tbody></table></div>
+</section>
+<section id="campaigns" hidden><div class="heading"><h2>Campaigns</h2><button class="primary" id="addGlobalCampaign">+ Add Campaign</button></div><div class="toolbar"><div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="campaignSearch" type="search" placeholder="Search campaign or business" aria-label="Search campaigns"></div><select id="campaignFilter" aria-label="Filter campaign status"><option value="all">All statuses</option><option value="active">Active</option><option value="inactive">Inactive</option><option value="scheduled">Scheduled</option><option value="expired">Expired</option></select><span class="count" id="campaignCount" aria-live="polite"></span></div><div class="tablewrap" tabindex="0" role="region" aria-label="Campaign grid"><table><thead><tr><th>Business</th><th>Campaign Name</th><th>Start Date</th><th>End Date</th><th>Status</th><th>Details</th></tr></thead><tbody id="globalRows"></tbody></table></div></section>
+<section id="campaignDetail" hidden><p id="campaignSaved" class="saved-message" role="status"></p>
+<div class="breadcrumbs"><button type="button" id="backCampaign">‹ Back</button></div>
+<div class="heading"><h2 id="campaignTitle">Campaign Details</h2><div class="preview-actions"><button id="previewSavedCampaign" type="button">Preview Promotion</button><button id="editCampaign">Edit Campaign</button></div></div>
+<div class="subtle" id="campaignBusiness"></div>
+<div id="campaignFields" class="detailgrid"></div>
+<div class="campaign-links">
+<div class="heading"><h3>Campaign Links</h3></div>
+<div class="link-qr-layout"><div id="generatedLinkRows" class="link-rows"><div class="url-row"><div class="url-value"><label>Promotion URL</label><a id="promotionLink" target="_blank" rel="noopener noreferrer"></a></div><button id="copyPromotionLink" type="button">Copy</button></div><div class="url-row"><div class="url-value"><label>Metrics URL</label><a id="metricsLink" target="_blank" rel="noopener noreferrer"></a></div><button id="copyMetricsLink" type="button">Copy</button></div></div>
+<div class="campaign-qr"><canvas id="campaignQRCanvas" width="1" height="1" aria-label="Promotion QR code"></canvas><button id="downloadCampaignQR" type="button">Download QR PNG</button><span id="qrNotice" class="hint" aria-live="polite"></span></div></div>
+<p id="linkNotice" class="hint" aria-live="polite"></p><p id="linkCopyMessage" class="saved-message" role="status"></p>
+</div>
+<div class="image-detail"><div><label>Promotional Image</label><div id="detailImageName" class="image-filename"></div><p id="detailImageMessage" class="hint"></p></div><img id="detailImageThumb" class="promotion-thumb" hidden alt="Campaign promotional image"></div>
+</section>
+<section id="businessFormScreen" hidden>
+<div class="breadcrumbs"><button type="button" id="backForm">‹ Cancel and go back</button></div>
+<div class="heading"><h2 id="formTitle">Add Business</h2></div>
+<form id="businessForm" class="business-form">
+<div class="detailgrid">
+<div class="field"><label for="formName">Business Name *</label><input id="formName" required maxlength="150" autocomplete="off"></div>
+<div class="field"><label for="formSlug">Slug *</label><input id="formSlug" required maxlength="150" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" autocomplete="off"><div class="hint" id="slugHint">Lowercase letters, numbers and hyphens.</div></div>
+<div class="field"><label for="formActive">Status</label><select id="formActive"><option value="true">Active</option><option value="false">Inactive</option></select></div>
+<div class="field"><label for="formWebsite">Website URL</label><div class="website-control"><span id="websitePrefix" aria-hidden="true">https://</span><input id="formWebsite" type="text" inputmode="url" autocapitalize="none" spellcheck="false" autocomplete="off" aria-label="Website address after the protocol"></div></div>
+<div class="field"><label for="primaryHex">Primary Color *</label><div class="color-control"><input id="primaryPicker" type="color" aria-label="Pick primary color"><input id="primaryHex" required maxlength="7" pattern="#[0-9A-Fa-f]{6}" placeholder="#000000"></div></div>
+<div class="field"><label for="secondaryHex">Secondary Color *</label><div class="color-control"><input id="secondaryPicker" type="color" aria-label="Pick secondary color"><input id="secondaryHex" required maxlength="7" pattern="#[0-9A-Fa-f]{6}" placeholder="#FFFFFF"></div></div>
+<div class="field"><label for="formStaff">Staff Code</label><input id="formStaff" autocomplete="new-password" type="password" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" autocomplete="off" placeholder="5 digits"><div id="staffHint" class="hint"></div></div>
+
+
+</div>
+<div class="form-actions"><button type="submit" class="primary" id="saveBusinessButton">Save Business</button><button type="button" id="cancelBusiness">Cancel</button></div>
+<p class="form-message" id="formMessage" role="alert" hidden></p>
+</form>
+</section>
+<section id="campaignFormScreen" hidden>
+<div class="breadcrumbs"><button type="button" id="backCampaignForm">‹ Cancel and go back</button></div>
+<div class="heading"><h2 id="campaignFormTitle">Add Campaign</h2></div>
+<form id="campaignForm" class="business-form campaign-form">
+<div class="detailgrid">
+<div class="field"><label for="campaignParent">Business *</label><select id="campaignParent" required></select></div>
+<div class="field"><label for="campaignActive">Status</label><select id="campaignActive"><option value="true">Active</option><option value="false">Inactive</option></select><div id="campaignStatusHint" class="hint"></div></div>
+<div class="field wide"><label for="campaignNameInput">Campaign Name *</label><input id="campaignNameInput" required maxlength="240" autocomplete="off"></div>
+<div class="field"><label for="campaignStart">Start Date (ET)</label><input id="campaignStart" type="date"></div>
+<div class="field"><label for="campaignEnd">End Date (ET) *</label><input id="campaignEnd" type="date" required></div>
+<div class="field wide"><label for="campaignTerms">Terms and Conditions</label><textarea id="campaignTerms" maxlength="6000" rows="4"></textarea></div>
+</div>
+<div class="image-entry"><div class="image-entry-controls"><label for="campaignImageFile">Promotional Image</label><input id="campaignImageFile" type="file" accept="image/png,image/jpeg,image/webp"><div id="imageFileInfo" class="image-filename"></div><p id="imageFileMessage" class="hint" aria-live="polite">PNG, JPEG or WebP · maximum 6 MB. Uploads when campaign is saved.</p></div><img id="formImageThumb" class="promotion-thumb" hidden alt="Selected promotional image preview"></div>
+<div class="form-actions"><button class="primary" id="saveCampaignButton" type="submit">Save Campaign</button><button id="previewDraftCampaign" type="button">Preview Promotion</button><button id="cancelCampaign" type="button">Cancel</button></div>
+<p id="campaignFormMessage" class="form-message" role="alert" hidden></p>
+</form>
+</section>
+<section id="promotionPreview" hidden>
+<div class="preview-toolbar"><button type="button" id="backFromPreview">‹ Back to Campaign</button><div class="preview-toolbar-title"><h2>Promotion Preview</h2><span>Preview only — no live activity</span></div><div class="preview-actions"><button id="previewDesktop" type="button" aria-pressed="true">Desktop</button><button id="previewMobile" type="button" aria-pressed="false">Mobile</button></div></div>
+<div id="previewImageStatus" class="preview-warning" aria-live="polite"></div>
+<div class="preview-stage"><iframe id="previewFrame" title="Customer-facing promotion preview" sandbox="" referrerpolicy="no-referrer"></iframe></div>
+</section>
+</main><footer class="footer"><span>© 2027 RMH Solutions LLC · Digital Promotions Platform</span></footer>
+<script type="application/json" id="promotionTemplate">"\u003c!doctype html>\n\u003chtml lang=\"en\">\n\u003chead>\n  \u003cmeta charset=\"utf-8\" />\n  \u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\" />\n  \u003cmeta name=\"theme-color\" content=\"#17130f\" />\n  \u003cmeta name=\"description\" content=\"Single-use digital promotion.\" />\n  \u003ctitle>Digital Promotion\u003c/title>\n  \u003cstyle>\n    :root{--primary:#17130f;--secondary:#d79b2b;--cream:#f7f1e8;--text:#17130f;--muted:#6f6255;--line:#ddd2c5;--success:#1f7a45;--error:#a12d2d;--shadow:0 18px 48px rgba(0,0,0,.20)}\n    *{box-sizing:border-box} body{margin:0;min-height:100vh;background:var(--cream);color:var(--text);font-family:\"Avenir Next\",Avenir,\"Helvetica Neue\",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}.page{width:min(760px,100%);margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 40px rgba(0,0,0,.08)}header{background:#fff}.header-image{display:none;width:100%;height:auto;object-fit:cover}.logo-wrap{display:flex;justify-content:center;align-items:center;padding:18px 20px;background:#fff;border-bottom:4px solid var(--secondary)}.logo-wrap img{display:none;max-width:min(240px,62vw);max-height:110px;width:auto;height:auto;object-fit:contain}main{padding:28px 20px 42px;background:linear-gradient(180deg,#fff 0%,var(--cream) 100%)}.loading,.fatal{text-align:center;padding:60px 20px;color:var(--muted);line-height:1.6}.fatal{color:var(--error)}.content{display:none}.business-name{margin:0;text-align:center;color:var(--primary);font-size:14px;font-weight:800;letter-spacing:.20em;text-transform:uppercase}h1{margin:10px auto 18px;max-width:680px;text-align:center;color:var(--primary);font-size:clamp(30px,6vw,48px);line-height:1.08;letter-spacing:-.03em}.promo-art{display:none;width:100%;height:auto;margin:22px 0 24px;box-shadow:var(--shadow)}.details{margin:0 0 24px;padding:20px;border:1px solid var(--line);background:#fff}.details p{margin:7px 0;color:var(--muted);font-size:15px;line-height:1.5}.details strong{color:var(--primary)}.claim-btn,.save-btn,.website-btn{width:100%;border:0;border-radius:0;padding:17px 18px;font:inherit;font-weight:800;font-size:17px;cursor:pointer;text-decoration:none;text-align:center;display:block}.claim-btn{background:var(--secondary);color:var(--primary)}.claim-btn:disabled{opacity:.55;cursor:not-allowed}.save-btn{margin-top:12px;background:var(--primary);color:#fff}.website-btn{margin-top:12px;border:1px solid var(--primary);background:#fff;color:var(--primary)}.issued{display:none;margin-top:26px;padding:24px 20px;background:#fff;border-top:5px solid var(--secondary);box-shadow:var(--shadow);text-align:center}.issued-label{margin:0 0 8px;color:var(--muted);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.code{margin:0;color:var(--primary);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:clamp(24px,7vw,38px);font-weight:800;letter-spacing:.04em;word-break:break-word}.qr-wrap{display:flex;justify-content:center;align-items:center;margin:22px auto 14px;min-height:240px}.qr-wrap img{display:block;width:min(260px,75vw);height:auto}.valid-through{margin:10px 0 0;color:var(--primary);font-size:14px;font-weight:800;text-transform:uppercase}.instructions{margin:12px auto 0;max-width:520px;color:var(--muted);font-size:14px;line-height:1.55}.status{min-height:22px;margin:16px 0 0;text-align:center;color:var(--muted);font-size:14px}.status.success{color:var(--success)}.status.error{color:var(--error)}footer{padding:24px 20px 34px;text-align:center;color:#8d8174;background:var(--cream);font-size:12px}@media (max-width:560px){main{padding-left:14px;padding-right:14px}.details{padding:17px}.issued{padding-left:14px;padding-right:14px}}\n  \u003c/style>\n\u003c/head>\n\u003cbody>\n  \u003cdiv class=\"page\">\n    \u003cheader>\n      \u003cimg id=\"headerImage\" class=\"header-image\" alt=\"\" />\n      \u003cdiv class=\"logo-wrap\">\u003cimg id=\"businessLogo\" alt=\"\" />\u003c/div>\n    \u003c/header>\n    \u003cmain>\n      \u003cdiv id=\"loading\" class=\"loading\">Loading promotion...\u003c/div>\n      \u003cdiv id=\"fatal\" class=\"fatal\" style=\"display:none;\">\u003c/div>\n      \u003csection id=\"content\" class=\"content\">\n        \u003cp id=\"businessName\" class=\"business-name\">\u003c/p>\n        \u003ch1 id=\"campaignName\">\u003c/h1>\n        \u003cimg id=\"promotionImage\" class=\"promo-art\" alt=\"Promotion artwork\" />\n        \u003cdiv class=\"details\">\n          \u003cp>\u003cstrong>Offer:\u003c/strong> \u003cspan id=\"offerText\">\u003c/span>\u003c/p>\n          \u003cp>\u003cstrong>Terms:\u003c/strong> \u003cspan id=\"termsText\">\u003c/span>\u003c/p>\n          \u003cp>\u003cstrong>Valid through:\u003c/strong> \u003cspan id=\"expiresText\">\u003c/span>\u003c/p>\n        \u003c/div>\n        \u003cbutton id=\"claimButton\" class=\"claim-btn\" type=\"button\">Get My Promotion\u003c/button>\n        \u003csection id=\"issuedSection\" class=\"issued\" aria-live=\"polite\">\n          \u003cp class=\"issued-label\">Your Single-Use Promotion\u003c/p>\n          \u003cp id=\"promotionCode\" class=\"code\">\u003c/p>\n          \u003cdiv class=\"qr-wrap\">\u003cimg id=\"qrImage\" alt=\"Promotion redemption QR code\" />\u003c/div>\n          \u003cbutton id=\"saveButton\" class=\"save-btn\" type=\"button\">Save Promotion\u003c/button>\n        \u003c/section>\n        \u003ca id=\"websiteButton\" class=\"website-btn\" href=\"#\" target=\"_blank\" rel=\"noopener\" style=\"display:none;\">Visit Website\u003c/a>\n        \u003cp id=\"statusMessage\" class=\"status\" role=\"status\">\u003c/p>\n      \u003c/section>\n    \u003c/main>\n    \u003cfooter>RMH Solutions • Digital Promotions Platform\u003c/footer>\n  \u003c/div>\n\n  \n  \n\u003c/body>\n\u003c/html>\n"</script>
+<script type="application/json" id="snapshot">{"businesses":[],"campaigns":[],"loaded":false}</script>
+<script id="qrEncoder">
+/* Bundled QRCode for JavaScript from qrcode-terminal 0.12.0. Modules are unmodified; adapted to a browser module loader.
+MIT License — QRCode for JavaScript, Copyright (c) 2009 Kazuhiko Arase.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+==============================================================
+This product also include the following software:
+==============================================================
+
+ QRCode for JavaScript
+
+ Copyright (c) 2009 Kazuhiko Arase
+
+ URL: http://www.d-project.com/
+
+ Licensed under the MIT license:
+   http://www.opensource.org/licenses/mit-license.php
+
+ The word "QR Code" is registered trademark of 
+ DENSO WAVE INCORPORATED
+   http://www.denso-wave.com/qrcode/faqpatent-e.html
+
+Located in ./vendor/QRCode
+- project has been modified to work in Node and some refactoring was done for code cleanup
+
+*/
+(function(global){
+"use strict";
+const modules={'./QR8bitByte':function(module,exports,require){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+},
+'./QRBitBuffer':function(module,exports,require){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+},
+'./QRErrorCorrectLevel':function(module,exports,require){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+},
+'./QRMaskPattern':function(module,exports,require){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+},
+'./QRMath':function(module,exports,require){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+},
+'./QRMode':function(module,exports,require){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+},
+'./QRPolynomial':function(module,exports,require){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+},
+'./QRRSBlock':function(module,exports,require){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+},
+'./QRUtil':function(module,exports,require){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+},
+'./index':function(module,exports,require){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+}};
+const cache={};
+function require(id){if(cache[id])return cache[id].exports;if(!modules[id])throw Error("Unknown QR module "+id);const module={exports:{}};cache[id]=module;modules[id](module,module.exports,require);return module.exports}
+const QRCode=require("./index"),levels=require("./QRErrorCorrectLevel");
+global.RMHQRCode=function(text){const qr=new QRCode(-1,levels.M);qr.addData(text);qr.make();return qr};
+})(globalThis);
+</script>
+<script>
+'use strict';
+const snapshot=JSON.parse(document.getElementById('snapshot').textContent);
+const EDGE='https://cavvmywysmuzezuobbow.supabase.co/functions/v1/admin-promotions-v1';
+const PUBLISHABLE_KEY='sb_publishable_ppHzTSvl-HkV0kmdPIdPLA_vXOAfW61';
+let demoCodeInMemory='';
+function edgeRequest(action,payload){const body={action};if(payload!==undefined)body.payload=payload;return fetch(EDGE,{method:'POST',headers:{'Content-Type':'application/json',apikey:PUBLISHABLE_KEY,'x-rmh-demo-code':demoCodeInMemory},body:JSON.stringify(body),cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});}
+let campaigns=snapshot.campaigns.map(c=>({...c}));
+const campaignStorageKey='disabled';
+const storageKey='disabled';
+let businesses=snapshot.businesses.map(b=>({...b}));
+let formMode='add',editingId=null,slugManual=false,savingBusiness=false,newBusinessId=null;
+const saveLocally=()=>false;
+const $=id=>document.getElementById(id), el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
+let selectedBusiness=null,selectedNested=null,selectedGlobal=null,ascending=true,screen="businesses",campaignOrigin="businessCampaigns";
+const businessById=id=>businesses.find(b=>b.id===id), related=id=>campaigns.filter(c=>c.business_id===id);
+function date(v){if(!v)return '—';const d=new Date(v);return Number.isNaN(+d)?'—':new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',month:'2-digit',day:'2-digit',year:'numeric'}).format(d)}
+function campaignState(c){if(!c.active)return 'inactive';if(c.expires_at&&+new Date(c.expires_at)<Date.now())return 'expired';if(c.start_at&&+new Date(c.start_at)>Date.now())return 'scheduled';return 'active'}
+function status(s){return el('span','status '+s,s[0].toUpperCase()+s.slice(1))}
+function cell(row,value,cls){const td=el('td',cls);if(value instanceof Node)td.append(value);else td.textContent=value??'—';row.append(td);return td}
+function clickableRow(id,selected,action){const row=el('tr',selected?'selected':'');row.dataset.id=id;row.setAttribute('aria-selected',String(selected));row.onclick=action;return row}
+function detailBtn(action,label){const b=el('button','rowaction','View ›');b.setAttribute('aria-label',label);b.onclick=e=>{e.stopPropagation();action()};return b}
+function empty(body,span,message){const tr=el('tr');const td=el('td','empty',message);td.colSpan=span;tr.append(td);body.append(tr)}
+function field(root,label,value,opts={}){const f=el('div','field'+(opts.wide?' wide':''));f.append(el('label','',label));const v=el('div','value');if(opts.color&&/^#[0-9a-f]{6}$/i.test(value||'')){const sw=el('span','swatch');sw.style.backgroundColor=value;v.append(sw)}if(opts.link&&value){try{const url=new URL(value);if(['https:','http:'].includes(url.protocol)){const a=el('a','',value);a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';v.append(a)}else v.append(document.createTextNode(value))}catch{v.append(document.createTextNode(value))}}else v.append(document.createTextNode(value||'—'));f.append(v);root.append(f)}
+function renderBusinesses(){const body=$('businessRows');body.replaceChildren();const q=$('businessSearch').value.trim().toLowerCase(),f=$('businessFilter').value;const list=businesses.filter(b=>(b.business_name+' '+b.slug).toLowerCase().includes(q)&&(f==='all'||f===(b.active?'active':'inactive'))).sort((a,b)=>(ascending?1:-1)*a.business_name.localeCompare(b.business_name));$('businessCount').textContent=list.length+' of '+businesses.length+' businesses';for(const b of list){const action=()=>chooseBusiness(b.id);const tr=clickableRow(b.id,b.id===selectedBusiness,action);cell(tr,b.business_name,'rowname');cell(tr,b.slug);cell(tr,status(b.active?'active':'inactive'));const countBtn=el('button','rowaction',String(related(b.id).length));countBtn.setAttribute('aria-label','View campaigns for '+b.business_name);countBtn.onclick=e=>{e.stopPropagation();openBusinessCampaigns(b.id,true)};cell(tr,countBtn,'right');cell(tr,detailBtn(action,'View '+b.business_name));body.append(tr)}if(!list.length)empty(body,5,'No matching businesses.')}
+function chooseBusiness(id){const b=businessById(id);if(!b)return;$('savedMessage').textContent='';selectedBusiness=id;selectedNested=null;$('businessTitle').textContent=b.business_name;const root=$('businessFields');root.replaceChildren();field(root,'Business Name',b.business_name);field(root,'Slug',b.slug);field(root,'Status',b.active?'Active':'Inactive');field(root,'Website',b.website_url,{link:true});field(root,'Primary Color',b.primary_color,{color:true});field(root,'Secondary Color',b.secondary_color,{color:true});field(root,'Created',date(b.created_at));renderNested();showScreen('businessDetail')}
+function campaignRow(c,global){const action=()=>chooseCampaign(c.id,global);const tr=clickableRow(c.id,c.id===(global?selectedGlobal:selectedNested),action);if(global)cell(tr,businessById(c.business_id)?.business_name||'—');cell(tr,c.campaign_name,'rowname');cell(tr,date(c.start_at));cell(tr,date(c.expires_at));cell(tr,status(campaignState(c)));cell(tr,detailBtn(action,'View '+c.campaign_name));return tr}
+function renderNested(){const all=related(selectedBusiness),q=$('nestedSearch').value.trim().toLowerCase(),list=all.filter(c=>c.campaign_name.toLowerCase().includes(q)),body=$('nestedCampaignRows');body.replaceChildren();$('associatedCount').textContent='('+all.length+')';$('nestedCount').textContent=list.length+' of '+all.length+' campaigns';list.forEach(c=>body.append(campaignRow(c,false)));if(!list.length)empty(body,5,all.length?'No matching campaigns.':'No campaigns associated with this business.')}
+function openBusinessCampaigns(id=selectedBusiness,reset=false){const b=businessById(id);if(!b)return;if(selectedBusiness!==id||reset){selectedNested=null;$('nestedSearch').value=''}selectedBusiness=id;$('businessCampaignTitle').textContent=b.business_name+' — Campaigns';renderNested();showScreen('businessCampaigns')}
+$('nestedSearch').oninput=renderNested;$('viewBusinessCampaigns').onclick=()=>openBusinessCampaigns(selectedBusiness,true);$('backBusinessDetail').onclick=()=>chooseBusiness(selectedBusiness);
+
+function renderGlobal(){const q=$('campaignSearch').value.trim().toLowerCase(),f=$('campaignFilter').value;const list=campaigns.filter(c=>(c.campaign_name+' '+(businessById(c.business_id)?.business_name||'')).toLowerCase().includes(q)&&(f==='all'||f===campaignState(c)));const body=$('globalRows');body.replaceChildren();$('campaignCount').textContent=list.length+' of '+campaigns.length+' campaigns';list.forEach(c=>body.append(campaignRow(c,true)));if(!list.length)empty(body,6,'No matching campaigns.')}
+function chooseCampaign(id,global){const c=campaigns.find(x=>x.id===id);if(!c)return;$('campaignSaved').textContent='';campaignOrigin=global?'campaigns':'businessCampaigns';if(global)selectedGlobal=id;else {selectedBusiness=c.business_id;selectedNested=id;}const root=$('campaignFields');root.replaceChildren();$('campaignTitle').textContent=c.campaign_name;$('campaignBusiness').textContent=businessById(c.business_id)?.business_name||'—';$('backCampaign').textContent=global?'‹ Back to Campaigns':'‹ Back to '+(businessById(c.business_id)?.business_name||'Business')+' Campaigns';field(root,'Start Date (ET)',date(c.start_at));field(root,'End Date (ET)',date(c.expires_at));field(root,'Status',campaignState(c).replace(/^./,s=>s.toUpperCase()));field(root,'Terms and Conditions',c.terms_text,{wide:true});showScreen('campaignDetail');renderCampaignLinks(c);showDetailImage(c)}
+function menusClose(){document.querySelectorAll('.menu>button').forEach(b=>{b.setAttribute('aria-expanded','false');$(b.getAttribute('aria-controls')).hidden=true})}
+function showScreen(which){screen=which;for(const id of ['businesses','businessDetail','businessCampaigns','campaigns','campaignDetail','businessFormScreen','campaignFormScreen','promotionPreview'])$(id).hidden=id!==which;menusClose();window.scrollTo(0,0)}
+function navigate(which){if(savingBusiness||savingCampaign)return;if(which==='campaigns')renderGlobal();else renderBusinesses();showScreen(which)}
+$('backBusinesses').onclick=()=>navigate('businesses');$('backCampaign').onclick=()=>{if(campaignOrigin==='campaigns')navigate('campaigns');else openBusinessCampaigns(selectedBusiness)};
+const validColor=v=>/^#[0-9a-f]{6}$/i.test(v);
+const slugify=v=>v.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+function configureColor(hex,picker,value){$(hex).value=validColor(value)?value.toUpperCase():'';$(picker).value=validColor(value)?value:'#000000'}
+function setWebsite(value){const raw=String(value||'').trim();const protocol=raw.match(/^https?:\/\//i);$('websitePrefix').textContent=protocol?protocol[0].toLowerCase():'https://';$('formWebsite').value=protocol?raw.slice(protocol[0].length):raw}
+function fullWebsite(){const address=$('formWebsite').value.trim();if(!address)return null;return /^[a-z][a-z0-9+.-]*:\/\//i.test(address)?address:$('websitePrefix').textContent+address}
+$('formWebsite').oninput=()=>{const v=$('formWebsite').value;if(/^https?:\/\//i.test(v))setWebsite(v)};
+function openBusinessForm(id=null){if(savingBusiness||savingCampaign||!snapshot.loaded)return;const b=id?businessById(id):null;if(id&&!b)return;formMode=b?'edit':'add';editingId=b?.id||null;newBusinessId=b?null:crypto.randomUUID();slugManual=!!b;$('formTitle').textContent=b?'Edit Business':'Add Business';$('formName').value=b?.business_name||'';$('formSlug').value=b?.slug||'';$('formSlug').readOnly=!!b;$('slugHint').textContent=b?'Existing slug is locked to preserve image and promotion references.':'Lowercase letters, numbers and hyphens.';$('formActive').value=String(b?.active??false);setWebsite(b?.website_url||'');configureColor('primaryHex','primaryPicker',b?b.primary_color:'#0B2342');configureColor('secondaryHex','secondaryPicker',b?b.secondary_color:'#249EAE');$('formStaff').value=b?'':'12345';$('formStaff').required=!b;$('staffHint').textContent=b?'Leave blank to retain the existing staff code.':'Default: 12345. Change before using a business operationally.';$('formMessage').hidden=true;$('formMessage').textContent='';showScreen('businessFormScreen');$('formName').focus()}
+function cancelForm(){if(savingBusiness)return;if(formMode==='edit'&&editingId)chooseBusiness(editingId);else navigate('businesses')}
+function validateBusiness(data,id){if(!data.business_name.trim())return 'Enter a business name.';if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(data.slug))return 'Enter a valid slug using lowercase letters, numbers and hyphens.';if(businesses.some(b=>b.id!==id&&b.slug.toLowerCase()===data.slug.toLowerCase()))return 'That slug is already in use.';if(data.website_url){try{if(!['http:','https:'].includes(new URL(data.website_url).protocol))return 'Website must start with http:// or https://.'}catch{return 'Enter a valid website URL.'}}if(!validColor(data.primary_color)||!validColor(data.secondary_color))return 'Enter both colors as six-digit hexadecimal values.';if((formMode==='add'||data.staff_code)&&!/^[0-9]{5}$/.test(data.staff_code||''))return 'Enter a five-digit staff code.';return ''}
+async function submitBusiness(e){
+ e.preventDefault();if(savingBusiness||!snapshot.loaded||!e.currentTarget.checkValidity())return;
+ const old=editingId?businessById(editingId):null;if(editingId&&!old)return;
+ const data={business_name:$('formName').value.trim(),slug:old?old.slug:$('formSlug').value.trim(),active:$('formActive').value==='true',website_url:fullWebsite(),primary_color:$('primaryHex').value.trim().toUpperCase(),secondary_color:$('secondaryHex').value.trim().toUpperCase()};
+ const code=$('formStaff').value.trim();if(code)data.staff_code=code;
+ const error=validateBusiness(data,editingId);
+ const msg=$('formMessage');msg.hidden=false;if(error){msg.textContent=error;return}
+ const id=old?old.id:newBusinessId; if(old)delete data.slug;
+ savingBusiness=true;$('saveBusinessButton').disabled=true;$('cancelBusiness').disabled=true;$('backForm').disabled=true;msg.textContent='Saving to Supabase…';
+ try{
+  const response=await edgeRequest('business',{operation:old?'update':'insert',id,data});
+  const result=await response.json();
+  if(response.status===401||response.status===503){demoCodeInMemory='';}if(!response.ok||!result.business)throw new Error(result.error||'Save could not be confirmed. Refresh and check the business grid before trying again.');
+  const saved=result.business;
+  if(saved.id!==id)throw new Error('Save response did not match the business. Refresh before trying again.');
+  const index=businesses.findIndex(b=>b.id===id);if(index<0)businesses.push(saved);else businesses[index]=saved;
+  const snapIndex=snapshot.businesses.findIndex(b=>b.id===id);if(snapIndex<0)snapshot.businesses.push(saved);else snapshot.businesses[snapIndex]=saved;
+  $('formStaff').value='';chooseBusiness(saved.id);renderBusinesses();$('savedMessage').textContent='Business saved to Supabase.';
+ }catch(error){msg.textContent=error instanceof TypeError?'Connection interrupted. Refresh and check whether the business was saved before retrying.':error.message;msg.hidden=false;}
+ finally{savingBusiness=false;$('saveBusinessButton').disabled=false;$('cancelBusiness').disabled=false;$('backForm').disabled=false;}
+}
+$('menuAddBusiness').onclick=()=>openBusinessForm();$('addBusiness').onclick=()=>openBusinessForm();$('editBusiness').onclick=()=>openBusinessForm(selectedBusiness);$('backForm').onclick=cancelForm;$('cancelBusiness').onclick=cancelForm;$('businessForm').onsubmit=submitBusiness;
+$('formName').oninput=()=>{if(!slugManual)$('formSlug').value=slugify($('formName').value)};$('formSlug').oninput=()=>{slugManual=true};
+for(const [hex,picker] of [['primaryHex','primaryPicker'],['secondaryHex','secondaryPicker']]){$(picker).oninput=()=>{$(hex).value=$(picker).value.toUpperCase()};$(hex).oninput=()=>{if(validColor($(hex).value))$(picker).value=$(hex).value}}
+const imageDB='rmh.promotions.demo.images.v1',imageStore='images';
+const allowedImageTypes={'image/png':'png','image/jpeg':'jpg','image/webp':'webp'};
+let pendingImage=null,pendingImageBusy=false,imageFormVersion=0,imageSelectionVersion=0,formThumbURL=null,detailThumbURL=null,detailImageVersion=0,savingCampaign=false;
+function openImageDB(){return new Promise((resolve,reject)=>{if(!globalThis.indexedDB){reject(new Error('Browser image storage is not available.'));return}let request;try{request=indexedDB.open(imageDB,1)}catch(e){reject(e);return}request.onupgradeneeded=()=>{if(!request.result.objectStoreNames.contains(imageStore))request.result.createObjectStore(imageStore)};request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error||new Error('Cannot open browser image storage.'));request.onblocked=()=>reject(new Error('Image storage is blocked. Close other copies of the app and try again.'))})}
+async function imageDBAccess(mode,key,blob){const db=await openImageDB();return new Promise((resolve,reject)=>{try{const tx=db.transaction(imageStore,mode),store=tx.objectStore(imageStore),req=mode==='readwrite'?store.put(blob,key):store.get(key);let value;req.onsuccess=()=>{value=req.result};tx.oncomplete=()=>{db.close();resolve(value)};tx.onabort=tx.onerror=()=>{db.close();reject(tx.error||new Error('Browser image storage failed.'))}}catch(e){db.close();reject(e)}})}
+function setThumb(id,blob){const img=$(id);const previous=id==='formImageThumb'?formThumbURL:detailThumbURL;if(previous)URL.revokeObjectURL(previous);img.onload=null;img.onerror=null;let next=null;if(blob){next=URL.createObjectURL(blob);img.src=next;img.hidden=false}else{img.removeAttribute('src');img.hidden=true}if(id==='formImageThumb')formThumbURL=next;else detailThumbURL=next}
+function publicAsset(path){if(typeof path!=='string'||!path||path.split('/').some(x=>!x||x==='.'||x==='..'))return '';return 'https://cavvmywysmuzezuobbow.supabase.co/storage/v1/object/public/promotion-assets/'+path.split('/').map(encodeURIComponent).join('/')}
+async function showDetailImage(c){const version=++detailImageVersion;setThumb('detailImageThumb',null);const path=c.promotion_image_filename;$('detailImageName').textContent=path||'No image selected';$('detailImageMessage').textContent='';if(!path)return;if(!c.demo_image_local){const img=$('detailImageThumb'),url=publicAsset(path);if(!url){$('detailImageMessage').textContent='Invalid image path.';return}img.onload=()=>{if(version===detailImageVersion){img.hidden=false;$('detailImageMessage').textContent='Stored in Supabase.'}};img.onerror=()=>{if(version===detailImageVersion){img.hidden=true;$('detailImageMessage').textContent='Image could not be loaded.'}};img.src=url;return}try{const blob=await imageDBAccess('readonly',path);if(version!==detailImageVersion)return;if(blob){setThumb('detailImageThumb',blob);$('detailImageMessage').textContent='Saved in this browser.'}else $('detailImageMessage').textContent='Local image not found in this browser.'}catch{if(version===detailImageVersion)$('detailImageMessage').textContent='Local image storage is unavailable.'}}
+function resetImageForm(c){
+ ++imageFormVersion;++imageSelectionVersion;pendingImage=null;pendingImageBusy=false;savingCampaign=false;
+ $('campaignImageFile').value='';$('saveCampaignButton').disabled=false;setThumb('formImageThumb',null);
+ $('imageFileInfo').textContent=c?.promotion_image_filename||'No image assigned';
+ $('imageFileMessage').textContent='PNG, JPEG or WebP · maximum 6 MB. Uploads when campaign is saved.';
+ if(c?.promotion_image_filename){const img=$('formImageThumb'),url=publicAsset(c.promotion_image_filename);if(url){img.onload=()=>{if(img.getAttribute('src')===url)img.hidden=false};img.onerror=()=>{if(img.getAttribute('src')===url)img.hidden=true};img.src=url;}}
+}
+function imageValidation(file){if(!file)return 'No file selected.';if(!allowedImageTypes[file.type])return 'Choose a PNG, JPEG or WebP image.';if(!file.size||file.size>6*1024*1024)return 'Image must be between 1 byte and 6 MB.';return ''}
+async function verifyImage(file){const url=URL.createObjectURL(file);try{const image=new Image();image.src=url;await image.decode();if(!image.naturalWidth||!image.naturalHeight)throw new Error('Invalid image.')}finally{URL.revokeObjectURL(url)}}
+$('campaignImageFile').onchange=async()=>{
+ if(savingCampaign)return;
+ const file=$('campaignImageFile').files?.[0];if(!file)return;
+ const old=campaigns.find(c=>c.id===campaignEditingId);
+ function restore(message){pendingImage=null;setThumb('formImageThumb',null);$('campaignImageFile').value='';$('imageFileInfo').textContent=old?.promotion_image_filename||'No image assigned';const img=$('formImageThumb'),url=publicAsset(old?.promotion_image_filename);if(url){img.onload=()=>{if(img.getAttribute('src')===url)img.hidden=false};img.onerror=()=>{if(img.getAttribute('src')===url)img.hidden=true};img.src=url;}$('imageFileMessage').textContent=message;}
+ const version=++imageSelectionVersion,formVersion=imageFormVersion;
+ pendingImage=null;const error=imageValidation(file);if(error){pendingImageBusy=false;$('saveCampaignButton').disabled=false;restore(error);return}
+ pendingImageBusy=true;$('saveCampaignButton').disabled=true;setThumb('formImageThumb',null);$('imageFileMessage').textContent='Checking selected image…';
+ try{await verifyImage(file);if(version!==imageSelectionVersion||formVersion!==imageFormVersion)return;pendingImage=file;setThumb('formImageThumb',file);$('imageFileInfo').textContent=file.name;$('imageFileMessage').textContent='Image will upload when campaign is saved.';}
+ catch{if(version===imageSelectionVersion&&formVersion===imageFormVersion)restore('This file could not be opened as an image.');}
+ finally{if(version===imageSelectionVersion&&formVersion===imageFormVersion){pendingImageBusy=false;$('saveCampaignButton').disabled=false}}
+};
+function uniqueImagePath(businessId,campaignName,file){const b=businessById(businessId),id=globalThis.crypto?.randomUUID?.()||Date.now()+'-'+Math.random().toString(36).slice(2);return b.slug+'/'+(slugify(campaignName).slice(0,60)||'promotion')+'-'+id+'.'+allowedImageTypes[file.type]}
+let campaignEditingId=null,newCampaignId=null,campaignFormOrigin='campaigns',campaignFormReturn='campaigns';
+const etDateFormatter=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'});
+function dateInput(v){if(!v||Number.isNaN(+new Date(v)))return '';const parts=Object.fromEntries(etDateFormatter.formatToParts(new Date(v)).map(p=>[p.type,p.value]));return parts.year+'-'+parts.month+'-'+parts.day}
+const etClockFormatter=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
+function easternBoundary(ymd,end=false){const [y,m,d]=ymd.split('-').map(Number),h=end?23:0,min=end?59:0,sec=end?59:0;const target=Date.UTC(y,m-1,d,h,min,sec);let instant=target;for(let i=0;i<3;i++){const p=Object.fromEntries(etClockFormatter.formatToParts(new Date(instant)).map(x=>[x.type,x.value]));const wall=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);instant+=target-wall}return new Date(instant).toISOString()}
+function validDay(value){if(!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;const d=new Date(value+'T00:00:00Z');return !Number.isNaN(+d)&&d.toISOString().slice(0,10)===value}
+function populateCampaignBusinesses(selected,locked){const select=$('campaignParent');select.replaceChildren();const placeholder=el('option','','Select a business');placeholder.value='';select.append(placeholder);for(const b of [...businesses].sort((a,b)=>a.business_name.localeCompare(b.business_name))){const opt=el('option','',b.business_name);opt.value=b.id;select.append(opt)}select.value=selected||'';select.disabled=locked}
+function openCampaignForm({id=null,businessId=null,origin='campaigns'}={}){if(savingCampaign||savingBusiness||!snapshot.loaded)return;const c=id?campaigns.find(x=>x.id===id):null;if(id&&!c)return;campaignEditingId=c?.id||null;newCampaignId=c?null:crypto.randomUUID();campaignFormOrigin=origin;campaignFormReturn=c?'campaignDetail':origin;$('campaignFormTitle').textContent=c?'Edit Campaign':'Add Campaign';populateCampaignBusinesses(c?.business_id||businessId,!!c||!!businessId);$('campaignNameInput').value=c?.campaign_name||'';$('campaignActive').value=String(c?.active??false);$('campaignActive').disabled=!c||(!c.active&&!c.promotion_image_filename);$('campaignStatusHint').textContent=$('campaignActive').disabled?'Save the promotional artwork first, then edit to activate.':'';$('campaignStart').value=c?dateInput(c.start_at):dateInput(new Date());$('campaignEnd').value=c?dateInput(c.expires_at):'';$('campaignEnd').min=$('campaignStart').value;$('campaignTerms').value=c?(c.terms_text||''):'';$('campaignFormMessage').hidden=true;$('campaignFormMessage').textContent='';resetImageForm(c);showScreen('campaignFormScreen');$('campaignNameInput').focus()}
+function cancelCampaignForm(){if(savingCampaign)return;++imageFormVersion;++imageSelectionVersion;pendingImage=null;setThumb('formImageThumb',null);if(campaignFormReturn==='campaignDetail'){chooseCampaign(campaignEditingId,campaignFormOrigin==='campaigns')}else if(campaignFormOrigin==='businessCampaigns'){openBusinessCampaigns(selectedBusiness)}else navigate('campaigns')}
+function validateCampaign(data,start,end){if(!businessById(data.business_id))return 'Select an existing business.';if(!data.campaign_name)return 'Enter a campaign name.';if(start&&!validDay(start))return 'Enter a valid start date.';if(!validDay(end))return 'Enter a valid end date.';if(start&&end<start)return 'End date cannot be earlier than the start date.';return ''}
+async function submitCampaign(e){
+ e.preventDefault();if(savingCampaign||savingBusiness||pendingImageBusy||!snapshot.loaded||!e.currentTarget.checkValidity())return;
+ const old=campaignEditingId?campaigns.find(c=>c.id===campaignEditingId):null;if(campaignEditingId&&!old)return;
+ const start=$('campaignStart').value,end=$('campaignEnd').value;
+ const data={business_id:old?.business_id||$('campaignParent').value,campaign_name:$('campaignNameInput').value.trim(),active:old?$('campaignActive').value==='true':false,terms_text:$('campaignTerms').value.trim()};
+ const msg=$('campaignFormMessage');const error=validateCampaign(data,start,end);msg.hidden=false;if(error){msg.textContent=error;return}
+ if(!old) data.active=false;
+ data.start_at=old&&start===dateInput(old.start_at)?old.start_at:start?easternBoundary(start):null;
+ data.expires_at=old&&end===dateInput(old.expires_at)?old.expires_at:easternBoundary(end,true);
+ const id=old?old.id:newCampaignId;const parent=data.business_id;
+ if(old)delete data.business_id;
+ savingCampaign=true;$('campaignImageFile').disabled=true;$('saveCampaignButton').disabled=true;$('cancelCampaign').disabled=true;$('backCampaignForm').disabled=true;$('previewDraftCampaign').disabled=true;msg.textContent=pendingImage?'Uploading image and saving campaign…':'Saving to Supabase…';
+ try{
+  const payload={operation:old?'update':'insert',id,data};
+  if(pendingImage){const file=pendingImage;payload.image={type:file.type,data:(await blobToDataURL(file)).split(',')[1]};}
+  const response=await edgeRequest('campaign',payload);
+  const result=await response.json();
+  if(response.status===401||response.status===503){demoCodeInMemory='';}if(!response.ok||!result.campaign)throw new Error(result.error||'Save could not be confirmed. Refresh and check the campaign grid before trying again.');
+  const saved=result.campaign;
+  if(saved.id!==id||saved.business_id!==parent)throw new Error('Save response did not match the campaign. Refresh before trying again.');
+  const index=campaigns.findIndex(c=>c.id===id);if(index<0)campaigns.push(saved);else campaigns[index]=saved;
+  const snapIndex=snapshot.campaigns.findIndex(c=>c.id===id);if(snapIndex<0)snapshot.campaigns.push(saved);else snapshot.campaigns[snapIndex]=saved;
+  pendingImage=null;setThumb('formImageThumb',null);chooseCampaign(saved.id,campaignFormOrigin==='campaigns');renderGlobal();renderNested();$('campaignSaved').textContent='Campaign saved to Supabase.';
+ }catch(error){msg.textContent=error instanceof TypeError?'Connection interrupted. Refresh and check whether the campaign was saved before retrying.':error.message;msg.hidden=false;}
+ finally{savingCampaign=false;$('campaignImageFile').disabled=false;$('saveCampaignButton').disabled=false;$('cancelCampaign').disabled=false;$('backCampaignForm').disabled=false;$('previewDraftCampaign').disabled=false;}
+}
+$('menuAddCampaign').onclick=()=>openCampaignForm();
+$('addGlobalCampaign').onclick=()=>openCampaignForm();
+$('addNestedCampaign').onclick=()=>openCampaignForm({businessId:selectedBusiness,origin:'businessCampaigns'});
+$('editCampaign').onclick=()=>openCampaignForm({id:campaignOrigin==='campaigns'?selectedGlobal:selectedNested,origin:campaignOrigin});
+$('backCampaignForm').onclick=cancelCampaignForm;$('cancelCampaign').onclick=cancelCampaignForm;$('campaignForm').onsubmit=submitCampaign;
+$('campaignStart').oninput=()=>{$('campaignEnd').min=$('campaignStart').value};
+const promotionPage='https://rmhsolutions.io/DigitalPromotions/Promotion-v3.html';
+let linkCampaign=null;
+function campaignURLs(c){const promotion=new URL(promotionPage);promotion.searchParams.set('business',c.business_id);promotion.searchParams.set('campaign',c.id);const metrics=new URL('Metrics.html',promotionPage);metrics.searchParams.set('business',c.business_id);return {promotion:promotion.href,metrics:metrics.href}}
+function setURLLink(id,url,enabled){const a=$(id);a.textContent=url;if(enabled){a.href=url;a.removeAttribute('aria-disabled')}else{a.removeAttribute('href');a.setAttribute('aria-disabled','true')}}
+function renderCampaignLinks(c){linkCampaign=c;$('linkCopyMessage').textContent='';const links=campaignURLs(c),publishedCampaign=snapshot.campaigns.some(x=>x.id===c.id&&x.business_id===c.business_id),publishedBusiness=snapshot.businesses.some(x=>x.id===c.business_id);setURLLink('promotionLink',links.promotion,!!publishedCampaign);setURLLink('metricsLink',links.metrics,!!publishedBusiness);const ready=publishedCampaign&&campaignState(c)==='active'&&!!businessById(c.business_id)?.active&&!!c.promotion_image_filename;renderCampaignQR(c,links.promotion,publishedCampaign,ready);$('linkNotice').textContent=publishedCampaign?(ready?'Links use the live campaign records. Metrics opens at the business level.':'Campaign is saved, but is not ready for distribution (status, dates, business or artwork). Metrics is business-level.'):'Demo campaign — promotion URL is a proposed address and will not resolve until published. Metrics is business-level.'}
+async function copyURL(text){if(!text)return;try{if(!navigator.clipboard?.writeText)throw Error();await navigator.clipboard.writeText(text);$('linkCopyMessage').textContent='URL copied.'}catch{const field=document.createElement('textarea');field.value=text;field.setAttribute('readonly','');field.style.position='fixed';field.style.opacity='0';document.body.append(field);field.select();let success=false;try{success=document.execCommand('copy')}catch{}field.remove();$('linkCopyMessage').textContent=success?'URL copied.':'Could not copy automatically. Select and copy the displayed URL.'}}
+$('copyPromotionLink').onclick=()=>copyURL(campaignURLs(linkCampaign).promotion);
+$('copyMetricsLink').onclick=()=>copyURL(campaignURLs(linkCampaign).metrics);
+let currentQRFilename='';
+function renderCampaignQR(c,url,published,ready){const canvas=$('campaignQRCanvas'),button=$('downloadCampaignQR');try{const qr=globalThis.RMHQRCode(url),count=qr.getModuleCount(),modulePixels=20,quiet=4,dimension=(count+quiet*2)*modulePixels;canvas.width=canvas.height=dimension;const ctx=canvas.getContext('2d');if(!ctx)throw Error('Canvas unavailable');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,dimension,dimension);ctx.fillStyle='#000000';for(let y=0;y<count;y++)for(let x=0;x<count;x++)if(qr.isDark(y,x))ctx.fillRect((x+quiet)*modulePixels,(y+quiet)*modulePixels,modulePixels,modulePixels);const b=businessById(c.business_id);currentQRFilename=(published?(ready?'':'NOT-READY-'):'DEMO-')+(b?.slug||'promotion')+'-'+c.id+'-qr.png';canvas.hidden=false;button.disabled=false;$('qrNotice').textContent=published?(ready?'Promotion QR code':'Not ready for distribution'):'DEMO · Not published'}catch(error){canvas.hidden=true;button.disabled=true;currentQRFilename='';$('qrNotice').textContent='QR code could not be generated.'}}
+$('downloadCampaignQR').onclick=()=>{if(!currentQRFilename)return;const name=currentQRFilename,canvas=$('campaignQRCanvas');canvas.toBlob(blob=>{if(!blob){$('qrNotice').textContent='Unable to create PNG.';return}const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)},'image/png')};
+let previewOrigin='campaignDetail',previewVersion=0;
+const previewTemplate=JSON.parse($('promotionTemplate').textContent);
+function blobToDataURL(blob){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=()=>reject(reader.error);reader.readAsDataURL(blob)})}
+function previewDate(value){if(!value||Number.isNaN(+new Date(value)))return 'No expiration date';return new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'America/New_York'}).format(new Date(value))}
+function buildPreviewDocument(b,c,imageData){const d=new DOMParser().parseFromString(previewTemplate,'text/html'),get=id=>d.getElementById(id);const primary=validColor(b.primary_color)?b.primary_color:'#17130f',secondary=validColor(b.secondary_color)?b.secondary_color:'#d79b2b';d.documentElement.style.setProperty('--primary',primary);d.documentElement.style.setProperty('--secondary',secondary);d.querySelector('meta[name="theme-color"]').setAttribute('content',primary);d.title=c.campaign_name+' | '+b.business_name;get('businessName').textContent=b.business_name;get('campaignName').textContent=c.campaign_name;get('offerText').textContent=c.campaign_name;get('termsText').textContent=c.terms_text||'See business for details.';get('expiresText').textContent=previewDate(c.expires_at);get('loading').style.display='none';get('fatal').style.display='none';get('content').style.display='block';if(imageData&&(imageData===publicAsset(c.promotion_image_filename)||/^data:image\/(png|jpeg|webp);base64,/i.test(imageData))){get('promotionImage').src=imageData;get('promotionImage').style.display='block'}if(b.website_url){const website=get('websiteButton');website.removeAttribute('href');website.removeAttribute('target');website.setAttribute('aria-disabled','true');website.style.display='block';website.style.cursor='default'}const claim=get('claimButton');claim.disabled=true;claim.style.opacity='1';claim.style.cursor='default';get('issuedSection').remove();d.querySelectorAll('script').forEach(x=>x.remove());const csp=d.createElement('meta');csp.setAttribute('http-equiv','Content-Security-Policy');csp.setAttribute('content',"default-src 'none'; img-src data: https://cavvmywysmuzezuobbow.supabase.co; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'");d.head.prepend(csp);return '<!doctype html>\n'+d.documentElement.outerHTML}
+function setPreviewDevice(mobile){$('previewFrame').classList.toggle('mobile',mobile);$('previewDesktop').setAttribute('aria-pressed',String(!mobile));$('previewMobile').setAttribute('aria-pressed',String(mobile))}
+async function openPromotionPreview(draft){const origin=draft?'campaignFormScreen':'campaignDetail';const old=campaigns.find(c=>c.id===(draft?campaignEditingId:campaignOrigin==='campaigns'?selectedGlobal:selectedNested));let c=old,b=draft?businessById(old?.business_id||$('campaignParent').value):old?businessById(old.business_id):null;const showError=message=>{const target=$(draft?'campaignFormMessage':'campaignSaved');target.textContent=message;target.hidden=false};
+if(!b){showError('Select a business before previewing the promotion.');return}if(draft){const name=$('campaignNameInput').value.trim(),end=$('campaignEnd').value;if(!name){showError('Enter a campaign name before previewing.');return}if(end&&!validDay(end)){showError('Enter a valid end date.');return}if(pendingImageBusy||savingCampaign){showError('Wait for the selected image to finish processing.');return}c={...(old||{}),campaign_name:name,terms_text:$('campaignTerms').value.trim(),expires_at:end?easternBoundary(end,true):null}}
+if(!c)return;const v=++previewVersion;let blob=draft?pendingImage:null,imageData='',warning='';if(!blob&&c.demo_image_local&&c.promotion_image_filename){try{blob=await imageDBAccess('readonly',c.promotion_image_filename)}catch{warning='Saved image could not be loaded from browser storage.'}}
+if(blob){try{imageData=await blobToDataURL(blob)}catch{warning='Selected image could not be displayed.'}}else if(c.promotion_image_filename&&!warning){imageData=publicAsset(c.promotion_image_filename);warning=imageData?'':'Invalid stored image reference.'}else if(!warning){warning='No promotion image selected.'}
+if(v!==previewVersion||screen!==origin)return;previewOrigin=origin;$('previewImageStatus').textContent=warning;$('backFromPreview').textContent=draft?'‹ Back to Editing Campaign':'‹ Back to Campaign Details';$('previewFrame').srcdoc=buildPreviewDocument(b,c,imageData);setPreviewDevice(false);showScreen('promotionPreview')}
+$('previewSavedCampaign').onclick=()=>openPromotionPreview(false);$('previewDraftCampaign').onclick=()=>openPromotionPreview(true);$('backFromPreview').onclick=()=>{++previewVersion;$('previewFrame').srcdoc='';showScreen(previewOrigin)};$('previewDesktop').onclick=()=>setPreviewDevice(false);$('previewMobile').onclick=()=>setPreviewDevice(true);
+document.querySelectorAll('.menu>button').forEach(b=>b.addEventListener('click',()=>{const open=b.getAttribute('aria-expanded')==='true';menusClose();if(!open){b.setAttribute('aria-expanded','true');$(b.getAttribute('aria-controls')).hidden=false}}));document.querySelectorAll('[data-nav]').forEach(b=>b.onclick=()=>navigate(b.dataset.nav));document.addEventListener('click',e=>{if(!e.target.closest('.menu'))menusClose()});document.addEventListener('keydown',e=>{if(e.key==='Escape')menusClose()});
+$('businessSearch').oninput=renderBusinesses;$('businessFilter').onchange=renderBusinesses;$('sortBusiness').onclick=()=>{ascending=!ascending;$('sortBusiness').textContent='Business Name '+(ascending?'↑':'↓');renderBusinesses()};$('campaignSearch').oninput=renderGlobal;$('campaignFilter').onchange=renderGlobal;
+$('adminNav').hidden=true;$('adminNav').style.display='none';
+$('demoAccessForm').onsubmit=async e=>{
+ e.preventDefault();if($('unlockPortal').disabled)return;
+ const code=$('demoCode').value;$('demoCode').value='';demoCodeInMemory=code;
+ const msg=$('demoAccessStatus');msg.textContent='Connecting…';$('unlockPortal').disabled=true;
+ try{
+  if(location.origin!=='https://rmhsolutions.io')throw new Error('Open the deployed Admin.html from https://rmhsolutions.io/DigitalPromotions/.');
+  const response=await edgeRequest('load');const data=await response.json();
+  if(!response.ok||!Array.isArray(data.businesses)||!Array.isArray(data.campaigns))throw new Error(data.error||'Could not load live records.');
+  snapshot.businesses=data.businesses;snapshot.campaigns=data.campaigns;snapshot.loaded=true;
+  businesses=data.businesses.map(b=>({...b}));campaigns=data.campaigns.map(c=>({...c}));
+  $('demoAccess').hidden=true;$('adminNav').hidden=false;$('adminNav').style.display='';
+  renderBusinesses();renderGlobal();showScreen('businesses');
+ }catch(error){demoCodeInMemory='';msg.textContent=error instanceof TypeError?'Could not connect to the cloud backend. Check the deployed URL and try again.':error.message;}
+ finally{$('unlockPortal').disabled=false;}
+};
+$('lockPortal').onclick=()=>{if(savingBusiness||savingCampaign)return;demoCodeInMemory='';location.reload();};
+$('demoCode').focus();
+</script></body></html>
